@@ -1,29 +1,29 @@
 [[NVPTX_LLVM_Backend]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "07816d885c43cd494f72a34861f039585de97214"
+git-tree-sha1 = "9bb6e4e6a7d6ba5bd25282c0b0302e09e3275e90"
 libc = "glibc"
 os = "linux"
 
     [[NVPTX_LLVM_Backend.download]]
-    sha256 = "54285c327e081788c90ba56658f060cc1576f28dda0df0d71e630465440d98d6"
-    url = "https://github.com/JuliaBinaryWrappers/NVPTX_LLVM_Backend_jll.jl/releases/download/NVPTX_LLVM_Backend-v23.1.2+4/NVPTX_LLVM_Backend.v23.1.2.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "11a103632c13ac8641d2c87de0cd72ce9b1eee360d61cfaf814ceb7f84bb68e5"
+    url = "https://github.com/JuliaBinaryWrappers/NVPTX_LLVM_Backend_jll.jl/releases/download/NVPTX_LLVM_Backend-v23.1.2+5/NVPTX_LLVM_Backend.v23.1.2.aarch64-linux-gnu-cxx11.tar.gz"
 [[NVPTX_LLVM_Backend]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "2cf53973e014123fd09ea8056cefca212423b2ec"
+git-tree-sha1 = "fb5449589c1d3fe8d29c3a323ee335ccfda07366"
 libc = "glibc"
 os = "linux"
 
     [[NVPTX_LLVM_Backend.download]]
-    sha256 = "76df7fab4053a2d850828d15d07003dd7ea48bed50c7f88338838769842d40fe"
-    url = "https://github.com/JuliaBinaryWrappers/NVPTX_LLVM_Backend_jll.jl/releases/download/NVPTX_LLVM_Backend-v23.1.2+4/NVPTX_LLVM_Backend.v23.1.2.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "2f9d8d909dd35a401ea140c58a05437f4efbd7e5679cc8df4d84d315b3413f24"
+    url = "https://github.com/JuliaBinaryWrappers/NVPTX_LLVM_Backend_jll.jl/releases/download/NVPTX_LLVM_Backend-v23.1.2+5/NVPTX_LLVM_Backend.v23.1.2.x86_64-linux-gnu-cxx11.tar.gz"
 [[NVPTX_LLVM_Backend]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "baf306ea34e882a1085e62c35857f566fdd90d77"
+git-tree-sha1 = "ba25f82c2aac0bf5460dc68ce8368df4274fbb0f"
 os = "windows"
 
     [[NVPTX_LLVM_Backend.download]]
-    sha256 = "090e8b8977e8f4a9e5d6efc11c950daeee222789a9698d1887ec63a14a4c17be"
-    url = "https://github.com/JuliaBinaryWrappers/NVPTX_LLVM_Backend_jll.jl/releases/download/NVPTX_LLVM_Backend-v23.1.2+4/NVPTX_LLVM_Backend.v23.1.2.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "7bd7f6983c31a96d593289889e179ee6e31d90be55d600d0cca80bc49289305e"
+    url = "https://github.com/JuliaBinaryWrappers/NVPTX_LLVM_Backend_jll.jl/releases/download/NVPTX_LLVM_Backend-v23.1.2+5/NVPTX_LLVM_Backend.v23.1.2.x86_64-w64-mingw32-cxx11.tar.gz"
